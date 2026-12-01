@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "0.0.5-beta",
-    "notes":  "AF100 Compatibility Mode: AF100 dispense flow on standard scale settings (ARM gate, no zero commands, adaptive settle + deviation retries) - internal test build",
-    "appFile":  "releases/FW005app.bin",
-    "published":  "2026-09-28"
+    "version":  "0.0.6-beta",
+    "notes":  "Beta test build: trickler-to-trickler pairing (ESP-NOW), WiFi/web portal rework (3 saved networks, per-unit admin PIN, fleet relay, OTA rollback), AF100 tuning menu (device + web), touch responsiveness changes, MQTT remote support removed",
+    "appFile":  "releases/FW006app.bin",
+    "published":  "2026-12-01"
 }
