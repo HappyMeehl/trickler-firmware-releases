@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "0.0.6-beta",
-    "notes":  "Beta test build: trickler-to-trickler pairing (ESP-NOW), WiFi/web portal rework (3 saved networks, per-unit admin PIN, fleet relay, OTA rollback), AF100 tuning menu (device + web), touch responsiveness changes, MQTT remote support removed",
-    "appFile":  "releases/FW006app.bin",
+    "version":  "0.0.7-beta",
+    "notes":  "Beta test build: group settings pushes and profile edits now reach other units (batched push, profile scope selector, Copy all 10 profiles), calibration never copied between units, CALIBRATE GROUP button, powder change from the web per unit/group/all, fleet sync without admin PIN",
+    "appFile":  "releases/FW007app.bin",
     "published":  "2026-12-01"
 }
