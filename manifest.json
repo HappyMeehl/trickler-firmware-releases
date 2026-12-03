@@ -80,6 +80,13 @@
             "notes": "Beta test build: group settings pushes and profile edits now reach other units (batched push, profile scope selector, Copy all 10 profiles), calibration never copied between units, CALIBRATE GROUP button, powder change from the web per unit/group/all, fleet sync without admin PIN",
             "published": "2026-12-01",
             "appFile": "releases/FW007app.bin"
+        },
+        {
+            "version": "0.0.8-beta",
+            "file": "releases/FW008.bin",
+            "notes": "Beta test build: Bench tab (all units live with CSV export), update the whole bench from one unit on the router (host downloads once and hands the image to peers), online update check fixed (manifest BOM)",
+            "published": "2026-12-02",
+            "appFile": "releases/FW008app.bin"
         }
     ]
 }
