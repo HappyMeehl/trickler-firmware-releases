@@ -1,4 +1,4 @@
-﻿{
+{
     "version":  "0.0.7-beta",
     "notes":  "Beta test build: group settings pushes and profile edits now reach other units (batched push, profile scope selector, Copy all 10 profiles), calibration never copied between units, CALIBRATE GROUP button, powder change from the web per unit/group/all, fleet sync without admin PIN",
     "appFile":  "releases/FW007app.bin",
