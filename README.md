@@ -2,7 +2,7 @@
 
 Public firmware binaries for the **Meehl Solutions Powder Trickler** (ESP32-S3).
 
-Two release channels, each with its own Squarespace updater page:
+Two release channels; the Squarespace updater page has a Stable / Beta switch that reads one or the other:
 
 | Channel | Folder    | Who it is for                                   | Versions          |
 |---------|-----------|-------------------------------------------------|-------------------|
