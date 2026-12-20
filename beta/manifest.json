@@ -9,7 +9,7 @@
             "version": "0.0.8-beta",
             "channel": "beta",
             "file": "beta/releases/FW008.bin",
-            "notes": "Beta test build: Bench tab (all units live with CSV export), update the whole bench from one unit on the router (host downloads once and hands the image to peers), online update check fixed (manifest BOM)",
+            "notes": "AF100 Compatibility",
             "published": "2026-12-02",
             "appFile": "beta/releases/FW008app.bin"
         },
