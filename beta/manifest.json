@@ -1,0 +1,65 @@
+{
+    "name": "Meehl Solutions Powder Trickler",
+    "channel": "beta",
+    "channelLabel": "Beta",
+    "chipFamily": "ESP32-S3",
+    "offset": 0,
+    "releases": [
+        {
+            "version": "0.0.8-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW008.bin",
+            "notes": "Beta test build: Bench tab (all units live with CSV export), update the whole bench from one unit on the router (host downloads once and hands the image to peers), online update check fixed (manifest BOM)",
+            "published": "2026-12-02",
+            "appFile": "beta/releases/FW008app.bin"
+        },
+        {
+            "version": "0.0.7-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW007.bin",
+            "notes": "Beta test build: group settings pushes and profile edits now reach other units (batched push, profile scope selector, Copy all 10 profiles), calibration never copied between units, CALIBRATE GROUP button, powder change from the web per unit/group/all, fleet sync without admin PIN",
+            "published": "2026-12-01",
+            "appFile": "beta/releases/FW007app.bin"
+        },
+        {
+            "version": "0.0.6-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW006.bin",
+            "notes": "Beta test build: trickler-to-trickler pairing (ESP-NOW), WiFi/web portal rework (3 saved networks, per-unit admin PIN, fleet relay, OTA rollback), AF100 tuning menu (device + web), touch responsiveness changes, MQTT remote support removed",
+            "published": "2026-12-01",
+            "appFile": "beta/releases/FW006app.bin"
+        },
+        {
+            "version": "0.0.5-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW005.bin",
+            "notes": "AF100 Compatibility Mode: AF100 dispense flow on standard scale settings (ARM gate, no zero commands, adaptive settle + deviation retries) - internal test build",
+            "published": "2026-09-28",
+            "appFile": "beta/releases/FW005app.bin"
+        },
+        {
+            "version": "0.0.4-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW004.bin",
+            "notes": "AF100 Beta (Non-Functional Testing): passive scale stream mode, ARM dispense gate, admin raw scale monitor - internal test build, not for production use",
+            "published": "2026-09-02",
+            "appFile": "beta/releases/FW004app.bin"
+        },
+        {
+            "version": "0.0.3-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW003.bin",
+            "notes": "Test build: USB now defaults to native serial (web flashing just works; PC typing enables USB HID mode via menu, restart required), new WiFi menu (Create/Join a network, IP+MAC, connect QR), multi-unit discovery + keyboard fixes.",
+            "published": "2026-08-30",
+            "appFile": "beta/releases/FW003app.bin"
+        },
+        {
+            "version": "0.0.2-beta",
+            "channel": "beta",
+            "file": "beta/releases/FW002.bin",
+            "notes": "Test build: USB now defaults to native serial (web flashing just works; PC typing enables USB HID mode via menu, restart required), new WiFi menu (Create/Join a network, IP+MAC, connect QR), multi-unit discovery + keyboard fixes.",
+            "published": "2026-08-30",
+            "appFile": "beta/releases/FW002app.bin"
+        }
+    ]
+}
