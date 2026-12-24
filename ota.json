@@ -1,6 +1,6 @@
 {
-    "version":  "0.0.8-beta",
-    "notes":  "AF100 Compatibility",
-    "appFile":  "beta/releases/FW008app.bin",
-    "published":  "2026-12-02"
+    "version":  "0.0.11-beta",
+    "notes":  "Smarter throws, motor fix, Sartorius Entris II, new menu, 32 profiles, screen sleep",
+    "appFile":  "beta/releases/FW0011app.bin",
+    "published":  "2026-12-23"
 }

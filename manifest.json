@@ -57,6 +57,14 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11-beta",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW0011.bin",
+                         "notes":  "Smarter throws, motor fix, Sartorius Entris II, new menu, 32 profiles, screen sleep. Updating over USB erases saved settings and profiles: write them down first.",
+                         "published":  "2026-12-23",
+                         "appFile":  "beta/releases/FW0011app.bin"
+                     },
+                     {
                          "version":  "0.0.8-beta",
                          "channel":  "beta",
                          "file":  "beta/releases/FW008.bin",
