@@ -1,6 +1,6 @@
 {
     "version":  "0.0.11.1",
-    "notes":  "Admin page shows why the Trickler last restarted",
+    "notes":  "Smarter throws, motor fix, Sartorius, new menu, 32 profiles, restart report, minor bug fixes",
     "appFile":  "beta/releases/FW00111app.bin",
     "published":  "2026-12-24"
 }
