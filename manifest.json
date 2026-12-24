@@ -57,6 +57,14 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11.2",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW00112.bin",
+                         "notes":  "Improvements since 2.0.1: fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
+                         "published":  "2026-12-24",
+                         "appFile":  "beta/releases/FW00112app.bin"
+                     },
+                     {
                          "version":  "0.0.11.1",
                          "channel":  "beta",
                          "file":  "beta/releases/FW00111.bin",
