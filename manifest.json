@@ -57,6 +57,14 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11.1",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW00111.bin",
+                         "notes":  "Everything in 0.0.11-beta, plus: the Admin page now shows why the Trickler last restarted, so we can find the cause if one restarts by itself",
+                         "published":  "2026-12-24",
+                         "appFile":  "beta/releases/FW00111app.bin"
+                     },
+                     {
                          "version":  "0.0.11-beta",
                          "channel":  "beta",
                          "file":  "beta/releases/FW0011.bin",
