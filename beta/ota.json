@@ -1,7 +1,7 @@
 {
-    "version":  "0.0.11.3-rev-d.1",
-    "notes":  "A\u0026D scale setup and calibration, stream mode, profile fixes, for Rev C and Rev D boards",
-    "appFile":  "beta/releases/FW001131app.bin",
+    "version":  "0.0.11.3-rev-d.3",
+    "notes":  "Faster Fast mode, Calibrate scale button, throw records kept. Check your first charges",
+    "appFile":  "beta/releases/FW001133app.bin",
     "published":  "2026-12-29",
     "boards":  "CD"
 }

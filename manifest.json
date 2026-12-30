@@ -57,6 +57,15 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11.3-rev-d.3",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW001133.bin",
+                         "notes":  "Improvements since 2.0.1: new Calibrate scale button on the home screen; Fast mode waits less near the target by default, so check your first charges (profiles you already have keep their own numbers); hours, best throw and best streak no longer start over at every power-up; on the Trickler\u0027s web page you can choose to share its data with us for support and internal training, or say no thanks; sets up an A\u0026D FX-120i scale for you from the Trickler; calibrates the scale step by step with a 100 g weight; reads A\u0026D scales in stream mode and in their standard format; profiles keep both bulk calibration values; a new calibration can be saved straight into your profile; tap the profile name to open your profiles; tap the two windows on the throw screen to see more numbers; runs on Rev C and Rev D boards; fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
+                         "published":  "2026-12-29",
+                         "appFile":  "beta/releases/FW001133app.bin",
+                         "boards":  "CD"
+                     },
+                     {
                          "version":  "0.0.11.3-rev-d.1",
                          "channel":  "beta",
                          "file":  "beta/releases/FW001131.bin",
