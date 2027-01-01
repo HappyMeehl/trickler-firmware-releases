@@ -1,7 +1,7 @@
 {
     "version":  "0.0.11.5",
     "notes":  "Update from the screen: Settings > Update; daily check for new versions; larger weight",
-    "appFile":  "beta/releases/FW00115app.bin",
+    "appFile":  "beta/releases/FW00115app.gz",
     "published":  "2026-12-31",
     "boards":  "CD"
 }
