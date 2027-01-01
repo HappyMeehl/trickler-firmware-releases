@@ -20,7 +20,7 @@
                          "file":  "beta/releases/FW00114.bin",
                          "notes":  "Improvements since 2.0.1: complete UI rework; an A\u0026D scale that starts in grams is switched back to grains by the Trickler; Dispense works in any unit, the Trickler switches the scale to grains first and then starts; after Set up scale the scale sends its weight by itself, so its own buttons stay free (scales set up earlier: run Menu \u003e Settings \u003e Scale \u003e Set up scale once); weights in a unit the Trickler cannot be sure of are refused; new Calibrate scale button on the home screen; Fast mode waits less near the target by default, so check your first charges (profiles you already have keep their own numbers); hours, best throw and best streak no longer start over at every power-up; on the Trickler\u0027s web page you can choose to share its data with us for support and internal training, or say no thanks; sets up A\u0026D FX and FZ scales for you from the Trickler (120i, 200i, 300i, 500i, 123, 223, 323, 523); calibrates the scale step by step and tells you which weight it needs; reads A\u0026D scales in stream mode and in their standard format; profiles keep both bulk calibration values; a new calibration can be saved straight into your profile; tap the profile name to open your profiles; tap the two windows on the throw screen to see more numbers; runs on Rev C and Rev D boards; fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-31",
-                         "appFile":  "beta/releases/FW00114app.bin",
+                         "appFile":  "beta/releases/FW00114app.gz",
                          "boards":  "CD"
                      },
                      {
@@ -29,7 +29,7 @@
                          "file":  "beta/releases/FW001136.bin",
                          "notes":  "Improvements since 2.0.1: an A\u0026D scale that starts in grams is switched back to grains by the Trickler; Dispense works in any unit, the Trickler switches the scale to grains first and then starts; after Set up scale the scale sends its weight by itself, so its own buttons stay free (scales set up earlier: run Menu \u003e Settings \u003e Scale \u003e Set up scale once); weights in a unit the Trickler cannot be sure of are refused; new Calibrate scale button on the home screen; Fast mode waits less near the target by default, so check your first charges (profiles you already have keep their own numbers); hours, best throw and best streak no longer start over at every power-up; on the Trickler\u0027s web page you can choose to share its data with us for support and internal training, or say no thanks; sets up A\u0026D FX and FZ scales for you from the Trickler (120i, 200i, 300i, 500i, 123, 223, 323, 523); calibrates the scale step by step and tells you which weight it needs; reads A\u0026D scales in stream mode and in their standard format; profiles keep both bulk calibration values; a new calibration can be saved straight into your profile; tap the profile name to open your profiles; tap the two windows on the throw screen to see more numbers; runs on Rev C and Rev D boards; fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-31",
-                         "appFile":  "beta/releases/FW001136app.bin",
+                         "appFile":  "beta/releases/FW001136app.gz",
                          "boards":  "CD"
                      },
                      {
@@ -38,7 +38,7 @@
                          "file":  "beta/releases/FW001133.bin",
                          "notes":  "Improvements since 2.0.1: new Calibrate scale button on the home screen; Fast mode waits less near the target by default, so check your first charges (profiles you already have keep their own numbers); hours, best throw and best streak no longer start over at every power-up; on the Trickler\u0027s web page you can choose to share its data with us for support and internal training, or say no thanks; sets up an A\u0026D FX-120i scale for you from the Trickler; calibrates the scale step by step with a 100 g weight; reads A\u0026D scales in stream mode and in their standard format; profiles keep both bulk calibration values; a new calibration can be saved straight into your profile; tap the profile name to open your profiles; tap the two windows on the throw screen to see more numbers; runs on Rev C and Rev D boards; fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-29",
-                         "appFile":  "beta/releases/FW001133app.bin",
+                         "appFile":  "beta/releases/FW001133app.gz",
                          "boards":  "CD"
                      },
                      {
@@ -47,7 +47,7 @@
                          "file":  "beta/releases/FW001131.bin",
                          "notes":  "Improvements since 2.0.1: sets up an A\u0026D FX-120i scale for you from the Trickler; calibrates the scale step by step with a 100 g weight; reads A\u0026D scales in stream mode and in their standard format; profiles keep both bulk calibration values; a new calibration can be saved straight into your profile; tap the profile name to open your profiles; tap the two windows on the throw screen to see more numbers; runs on Rev C and Rev D boards; fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-29",
-                         "appFile":  "beta/releases/FW001131app.bin",
+                         "appFile":  "beta/releases/FW001131app.gz",
                          "boards":  "CD"
                      },
                      {
@@ -56,7 +56,7 @@
                          "file":  "beta/releases/FW00112.bin",
                          "notes":  "Improvements since 2.0.1: fixed a fault that could restart the Trickler during a session; learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-24",
-                         "appFile":  "beta/releases/FW00112app.bin"
+                         "appFile":  "beta/releases/FW00112app.gz"
                      },
                      {
                          "version":  "0.0.11.1",
@@ -64,7 +64,7 @@
                          "file":  "beta/releases/FW00111.bin",
                          "notes":  "Improvements since 2.0.1: learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance; the Admin page shows why the Trickler last restarted; minor bug fixes.",
                          "published":  "2026-12-24",
-                         "appFile":  "beta/releases/FW00111app.bin"
+                         "appFile":  "beta/releases/FW00111app.gz"
                      },
                      {
                          "version":  "0.0.11-beta",
@@ -72,7 +72,7 @@
                          "file":  "beta/releases/FW0011.bin",
                          "notes":  "Improvements since 2.0.1: learns your powder and scale on every throw; motor fix so bulk and trickle no longer run long or stop short; zero is confirmed before every throw; Sartorius Entris II support; automatic scale detection; Wi-Fi with a built-in web page to run, set up and update from your phone; run several Tricklers from one phone; PC Typing sends weights to your spreadsheet; simpler menu; up to 32 profiles; Normal, Fast and Slow modes with adjustable Fast mode settings; calibration results on screen; screen sleep and brightness; easier touch lists and bigger Back and Close buttons; AF100 mode; backup and restore; corrected Quality Control trickle variance.",
                          "published":  "2026-12-23",
-                         "appFile":  "beta/releases/FW0011app.bin"
+                         "appFile":  "beta/releases/FW0011app.gz"
                      },
                      {
                          "version":  "0.0.8-beta",
@@ -80,7 +80,7 @@
                          "file":  "beta/releases/FW008.bin",
                          "notes":  "AF100 Compatibility",
                          "published":  "2026-12-02",
-                         "appFile":  "beta/releases/FW008app.bin"
+                         "appFile":  "beta/releases/FW008app.gz"
                      },
                      {
                          "version":  "0.0.7-beta",
@@ -88,7 +88,7 @@
                          "file":  "beta/releases/FW007.bin",
                          "notes":  "Beta test build: group settings pushes and profile edits now reach other units (batched push, profile scope selector, Copy all 10 profiles), calibration never copied between units, CALIBRATE GROUP button, powder change from the web per unit/group/all, fleet sync without admin PIN",
                          "published":  "2026-12-01",
-                         "appFile":  "beta/releases/FW007app.bin"
+                         "appFile":  "beta/releases/FW007app.gz"
                      },
                      {
                          "version":  "0.0.6-beta",
@@ -96,7 +96,7 @@
                          "file":  "beta/releases/FW006.bin",
                          "notes":  "Beta test build: trickler-to-trickler pairing (ESP-NOW), WiFi/web portal rework (3 saved networks, per-unit admin PIN, fleet relay, OTA rollback), AF100 tuning menu (device + web), touch responsiveness changes, MQTT remote support removed",
                          "published":  "2026-12-01",
-                         "appFile":  "beta/releases/FW006app.bin"
+                         "appFile":  "beta/releases/FW006app.gz"
                      },
                      {
                          "version":  "0.0.5-beta",
@@ -104,7 +104,7 @@
                          "file":  "beta/releases/FW005.bin",
                          "notes":  "AF100 Compatibility Mode: AF100 dispense flow on standard scale settings (ARM gate, no zero commands, adaptive settle + deviation retries) - internal test build",
                          "published":  "2026-09-28",
-                         "appFile":  "beta/releases/FW005app.bin"
+                         "appFile":  "beta/releases/FW005app.gz"
                      },
                      {
                          "version":  "0.0.4-beta",
@@ -112,7 +112,7 @@
                          "file":  "beta/releases/FW004.bin",
                          "notes":  "AF100 Beta (Non-Functional Testing): passive scale stream mode, ARM dispense gate, admin raw scale monitor - internal test build, not for production use",
                          "published":  "2026-09-02",
-                         "appFile":  "beta/releases/FW004app.bin"
+                         "appFile":  "beta/releases/FW004app.gz"
                      },
                      {
                          "version":  "0.0.3-beta",
@@ -120,7 +120,7 @@
                          "file":  "beta/releases/FW003.bin",
                          "notes":  "Test build: USB now defaults to native serial (web flashing just works; PC typing enables USB HID mode via menu, restart required), new WiFi menu (Create/Join a network, IP+MAC, connect QR), multi-unit discovery + keyboard fixes.",
                          "published":  "2026-08-30",
-                         "appFile":  "beta/releases/FW003app.bin"
+                         "appFile":  "beta/releases/FW003app.gz"
                      },
                      {
                          "version":  "0.0.2-beta",
@@ -128,7 +128,7 @@
                          "file":  "beta/releases/FW002.bin",
                          "notes":  "Test build: USB now defaults to native serial (web flashing just works; PC typing enables USB HID mode via menu, restart required), new WiFi menu (Create/Join a network, IP+MAC, connect QR), multi-unit discovery + keyboard fixes.",
                          "published":  "2026-08-30",
-                         "appFile":  "beta/releases/FW002app.bin"
+                         "appFile":  "beta/releases/FW002app.gz"
                      }
                  ]
 }
