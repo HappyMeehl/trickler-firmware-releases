@@ -1,7 +1,7 @@
 {
-    "version":  "0.0.11.3-rev-d.6",
-    "notes":  "Scale back to grains by itself, Dispense in any unit, more A\u0026D FX and FZ scales",
-    "appFile":  "beta/releases/FW001136app.bin",
+    "version":  "0.0.11.4",
+    "notes":  "Complete UI rework",
+    "appFile":  "beta/releases/FW00114app.bin",
     "published":  "2026-12-31",
     "boards":  "CD"
 }
