@@ -6,6 +6,15 @@
     "offset":  0,
     "releases":  [
                      {
+                         "version":  "0.0.11.6",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW00116.bin",
+                         "notes":  "Updates over Wi-Fi are more reliable: the Trickler tries a second server by itself. If an update does not work, the screen says why.",
+                         "published":  "2026-12-31",
+                         "appFile":  "beta/releases/FW00116app.gz",
+                         "boards":  "CD"
+                     },
+                     {
                          "version":  "0.0.11.5",
                          "channel":  "beta",
                          "file":  "beta/releases/FW00115.bin",
