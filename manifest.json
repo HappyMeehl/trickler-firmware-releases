@@ -57,6 +57,15 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11.7",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW00117.bin",
+                         "notes":  "After updating, run Calibrate once, save it to your profile, and check your first charges. New WIFI menu: connect your phone directly to the Trickler, or connect the Trickler to your own WIFI. If a connection does not work, the screen says why. A sign on the home screen shows the connection and the signal strength. The screen no longer freezes when a phone leaves the Trickler\u0027s WIFI. Calibrate measures more in about the same time: also how much your bulk powder varies and how long your scale takes to settle. Both are shown with the results and used for the first charges. If Calibrate is stopped or cannot finish, your old values stay. Bulk stop offset is now called Min bulk gap and shows the number the Trickler has learned.",
+                         "published":  "2027-01-01",
+                         "appFile":  "beta/releases/FW00117app.gz",
+                         "boards":  "CD"
+                     },
+                     {
                          "version":  "0.0.11.6",
                          "channel":  "beta",
                          "file":  "beta/releases/FW00116.bin",

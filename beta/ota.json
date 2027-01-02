@@ -1,7 +1,7 @@
 {
-    "version":  "0.0.11.6",
-    "notes":  "Updates over Wi-Fi are more reliable; if one does not work, the screen says why",
-    "appFile":  "beta/releases/FW00116app.gz",
-    "published":  "2026-12-31",
+    "version":  "0.0.11.7",
+    "notes":  "New WIFI menu, no freeze when a phone leaves, Calibrate measures more: run it after updating",
+    "appFile":  "beta/releases/FW00117app.gz",
+    "published":  "2027-01-01",
     "boards":  "CD"
 }
