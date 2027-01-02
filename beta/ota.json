@@ -1,7 +1,7 @@
 {
-    "version":  "0.0.11.7",
-    "notes":  "New WIFI menu, no freeze when a phone leaves, Calibrate measures more: run it after updating",
-    "appFile":  "beta/releases/FW00117app.gz",
+    "version":  "0.0.11.8",
+    "notes":  "Fewer overthrows, new Calibrate screen. Get it under Settings \u003e Update \u003e Beta release",
+    "appFile":  "beta/releases/FW00118app.gz",
     "published":  "2027-01-01",
     "boards":  "CD"
 }

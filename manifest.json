@@ -57,6 +57,15 @@
                          "published":  "2026-04-20"
                      },
                      {
+                         "version":  "0.0.11.8",
+                         "channel":  "beta",
+                         "file":  "beta/releases/FW00118.bin",
+                         "notes":  "To get this version on the Trickler, use Settings \u003e Update \u003e Beta release. The Update button on the Update available card works from this version on. After updating, check your first charges on a scale you trust. If you come from a version before 0.0.11.7, run Calibrate once first and save it to your profile. Fewer overthrows: the last top-up drops about one kernel, and in Fast and Slow mode it is no longer cut off. Burst size can be set in every mode in steps of 1 %, and Fast now uses 95 % by default. A profile saved with 100 % is changed once, and you can set it back. New Calibrate screen: choose what to calibrate, see the time and the powder it needs, and follow the rounds and the values while it runs. The new values stand next to the old ones. If it cannot finish, it says why. New Dispense menu: one page, and every setting says what lower and higher do. See what the Trickler has learned, and let it start over. One odd heavy bulk throw no longer slows down the next charges. Your allowable error stays when you calibrate. The setup of an A\u0026D scale is more reliable.",
+                         "published":  "2027-01-01",
+                         "appFile":  "beta/releases/FW00118app.gz",
+                         "boards":  "CD"
+                     },
+                     {
                          "version":  "0.0.11.7",
                          "channel":  "beta",
                          "file":  "beta/releases/FW00117.bin",
